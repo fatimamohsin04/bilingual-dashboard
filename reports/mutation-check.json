@@ -1,0 +1,191 @@
+{
+  "summary": {
+    "mutants": 20,
+    "applied": 20,
+    "killed": 20,
+    "survived": [],
+    "notApplied": []
+  },
+  "results": [
+    {
+      "id": "M01",
+      "file": "src/stats.js",
+      "what": "percentage-point change keeps the binary noise (63.0 - 60.9 = 2.1000000000000014)",
+      "applied": true,
+      "killed": true,
+      "failedTests": 4,
+      "firstFailure": "the quarter-to-quarter changes in the reference file match the page data"
+    },
+    {
+      "id": "M02",
+      "file": "src/stats.js",
+      "what": "percent change divides by the end value instead of the start value",
+      "applied": true,
+      "killed": true,
+      "failedTests": 41,
+      "firstFailure": "[en/latn @280px] change bars: percent change equals the source"
+    },
+    {
+      "id": "M03",
+      "file": "src/charts.js",
+      "what": "a line-chart point carries a value that is 0.1 off the source figure",
+      "applied": true,
+      "killed": true,
+      "failedTests": 24,
+      "firstFailure": "[en/latn @280px] line charts: points, labels and aria text equal the source"
+    },
+    {
+      "id": "M04",
+      "file": "src/charts.js",
+      "what": "the chart SVG has no description",
+      "applied": true,
+      "killed": true,
+      "failedTests": 24,
+      "firstFailure": "[en/latn @280px] every chart has a title, a description, a table fallback and keyboard stops"
+    },
+    {
+      "id": "M05",
+      "file": "src/charts.js",
+      "what": "charts are not mirrored in right-to-left pages",
+      "applied": true,
+      "killed": true,
+      "failedTests": 16,
+      "firstFailure": "[ar/latn @280px] drawing stays inside the frame, and value labels do not overlap"
+    },
+    {
+      "id": "M06",
+      "file": "src/charts.js",
+      "what": "both line labels sit above their points, so labels collide where the lines meet",
+      "applied": true,
+      "killed": true,
+      "failedTests": 24,
+      "firstFailure": "[en/latn @280px] drawing stays inside the frame, and value labels do not overlap"
+    },
+    {
+      "id": "M07",
+      "file": "src/charts.js",
+      "what": "chart point hit areas shrink below 24 px",
+      "applied": true,
+      "killed": true,
+      "failedTests": 24,
+      "firstFailure": "[en/latn @280px] hit areas are at least 24 by 24 px, no inline colours, ids are unique"
+    },
+    {
+      "id": "M08",
+      "file": "src/format.js",
+      "what": "the digit style switch no longer changes numbers",
+      "applied": true,
+      "killed": true,
+      "failedTests": 8,
+      "firstFailure": "[en/arab] digits in the drawing follow the digit style"
+    },
+    {
+      "id": "M09",
+      "file": "src/format.js",
+      "what": "dates use the default calendar, which is Hijri for ar-SA",
+      "applied": true,
+      "killed": true,
+      "failedTests": 1,
+      "firstFailure": "the calendar is pinned to Gregorian in the locale itself, so no browser default can change it"
+    },
+    {
+      "id": "M10",
+      "file": "src/format.js",
+      "what": "years are grouped (2,024)",
+      "applied": true,
+      "killed": true,
+      "failedTests": 3,
+      "firstFailure": "years have no grouping separator"
+    },
+    {
+      "id": "M11",
+      "file": "src/styles.css",
+      "what": "secondary text colour is too light in the light theme",
+      "applied": true,
+      "killed": true,
+      "failedTests": 3,
+      "firstFailure": "the check can fail: a pair that is too weak is reported as failing"
+    },
+    {
+      "id": "M12",
+      "file": "src/styles.css",
+      "what": "second series colour goes back to a value below 3:1",
+      "applied": true,
+      "killed": true,
+      "failedTests": 2,
+      "firstFailure": "every text pair reaches 4.5:1 and every graphic pair 3:1 in the light theme"
+    },
+    {
+      "id": "M13",
+      "file": "src/styles.css",
+      "what": "a physical margin property replaces a logical one",
+      "applied": true,
+      "killed": true,
+      "failedTests": 1,
+      "firstFailure": "the colours use logical properties: no physical left/right margins, padding or floats in the CSS"
+    },
+    {
+      "id": "M14",
+      "file": "src/i18n.js",
+      "what": "an Arabic text is missing",
+      "applied": true,
+      "killed": true,
+      "failedTests": 4,
+      "firstFailure": "tests\\\\charts.test.js"
+    },
+    {
+      "id": "M15",
+      "file": "src/keys.js",
+      "what": "arrow keys wrap around at the end of a line",
+      "applied": true,
+      "killed": true,
+      "failedTests": 1,
+      "firstFailure": "movement stops at the ends and does not wrap"
+    },
+    {
+      "id": "M16",
+      "file": "src/spec.js",
+      "what": "the Saudi share is shown with one decimal, so the printed change differs from the difference of the printed ends",
+      "applied": true,
+      "killed": true,
+      "failedTests": 32,
+      "firstFailure": "[en/latn @280px] share bars: percentages equal the source shares"
+    },
+    {
+      "id": "M17",
+      "file": "src/sections.js",
+      "what": "the status line is no longer a live region",
+      "applied": true,
+      "killed": true,
+      "failedTests": 24,
+      "firstFailure": "[en/latn @280px] every chart has a title, a description, a table fallback and keyboard stops"
+    },
+    {
+      "id": "M18",
+      "file": "src/data.generated.js",
+      "what": "a figure on the page differs from the CSV",
+      "applied": true,
+      "killed": true,
+      "failedTests": 41,
+      "firstFailure": "[en/latn @280px] line charts: points, labels and aria text equal the source"
+    },
+    {
+      "id": "M19",
+      "file": "data/tourism.csv",
+      "what": "the CSV is edited without rebuilding the page data",
+      "applied": true,
+      "killed": true,
+      "failedTests": 35,
+      "firstFailure": "[en/latn @280px] line charts: points, labels and aria text equal the source"
+    },
+    {
+      "id": "M20",
+      "file": "src/sections.js",
+      "what": "table column headers lose their scope",
+      "applied": true,
+      "killed": true,
+      "failedTests": 24,
+      "firstFailure": "[en/latn @280px] every chart has a title, a description, a table fallback and keyboard stops"
+    }
+  ]
+}

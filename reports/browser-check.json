@@ -1,0 +1,1485 @@
+{
+  "browser": "Edg/158.0.4370.45",
+  "note": "Measured with a script in headless Microsoft Edge using real key events. No screen reader and no person was involved.",
+  "viewports": {
+    "wide": "1280 x 900",
+    "narrow": "390 x 844"
+  },
+  "checks": [
+    {
+      "id": "landmarks",
+      "description": "One banner, one main and one contentinfo landmark; the skip link target exists",
+      "pass": true,
+      "detail": {
+        "banner": 1,
+        "main": 1,
+        "contentinfo": 1
+      }
+    },
+    {
+      "id": "lang-dir-en",
+      "description": "English page: lang=\"en\" and dir=\"ltr\"",
+      "pass": true,
+      "detail": {
+        "lang": "en",
+        "dir": "ltr"
+      }
+    },
+    {
+      "id": "title-en",
+      "description": "The document title names the period",
+      "pass": true,
+      "detail": "Saudi tourism statistics, Q1 2024 to Q1 2025"
+    },
+    {
+      "id": "headings",
+      "description": "Headings never skip a level and there is one h1",
+      "pass": true,
+      "detail": [
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "charts-present",
+      "description": "Five charts, each with a title, a description of 40 or more characters, a summary, a live status line, a table and a toggle that points at it",
+      "pass": true,
+      "detail": [
+        {
+          "id": "occupancy",
+          "title": "Room occupancy by quarter",
+          "description": 309,
+          "points": 10,
+          "pointsWithName": 10,
+          "tabStops": 1,
+          "summaryLength": 367,
+          "statusLive": "polite",
+          "buttonControls": "occupancy-table-wrap",
+          "controlledTableExists": true,
+          "tableRows": 5,
+          "tableHidden": true
+        },
+        {
+          "id": "stay",
+          "title": "Average length of stay",
+          "description": 306,
+          "points": 10,
+          "pointsWithName": 10,
+          "tabStops": 1,
+          "summaryLength": 376,
+          "statusLive": "polite",
+          "buttonControls": "stay-table-wrap",
+          "controlledTableExists": true,
+          "tableRows": 5,
+          "tableHidden": true
+        },
+        {
+          "id": "employees",
+          "title": "Tourism employees, Saudi and non-Saudi",
+          "description": 294,
+          "points": 5,
+          "pointsWithName": 5,
+          "tabStops": 1,
+          "summaryLength": 253,
+          "statusLive": "polite",
+          "buttonControls": "employees-table-wrap",
+          "controlledTableExists": true,
+          "tableRows": 5,
+          "tableHidden": true
+        },
+        {
+          "id": "share",
+          "title": "Saudi share of tourism employees",
+          "description": 248,
+          "points": 5,
+          "pointsWithName": 5,
+          "tabStops": 1,
+          "summaryLength": 247,
+          "statusLive": "polite",
+          "buttonControls": "share-table-wrap",
+          "controlledTableExists": true,
+          "tableRows": 5,
+          "tableHidden": true
+        },
+        {
+          "id": "change",
+          "title": "Change in employees, first to last quarter",
+          "description": 238,
+          "points": 3,
+          "pointsWithName": 3,
+          "tabStops": 1,
+          "summaryLength": 168,
+          "statusLive": "polite",
+          "buttonControls": "change-table-wrap",
+          "controlledTableExists": true,
+          "tableRows": 3,
+          "tableHidden": true
+        }
+      ]
+    },
+    {
+      "id": "one-tab-stop-per-chart",
+      "description": "Every chart is one tab stop and every data point has a name",
+      "pass": true,
+      "detail": [
+        [
+          "occupancy",
+          10,
+          1,
+          10
+        ],
+        [
+          "stay",
+          10,
+          1,
+          10
+        ],
+        [
+          "employees",
+          5,
+          1,
+          5
+        ],
+        [
+          "share",
+          5,
+          1,
+          5
+        ],
+        [
+          "change",
+          3,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "skip-link-first",
+      "description": "The skip link is the first tab stop",
+      "pass": true,
+      "detail": [
+        "skip link",
+        "option lang=en",
+        "option digits=latn"
+      ]
+    },
+    {
+      "id": "tab-order-follows-page",
+      "description": "The tab order is the page order: 16 stops, nothing skipped, nothing extra",
+      "pass": true,
+      "detail": {
+        "observed": [
+          "skip link",
+          "option lang=en",
+          "option digits=latn",
+          "option theme=light",
+          "chart occupancy point 0",
+          "button \"Show as table\"",
+          "chart stay point 0",
+          "button \"Show as table\"",
+          "chart employees point 0",
+          "button \"Show as table\"",
+          "chart share point 0",
+          "button \"Show as table\"",
+          "chart change point 0",
+          "button \"Show as table\"",
+          "link \"Open the publication on \"",
+          "scrollable table"
+        ],
+        "expectedOrder": [
+          "skip link",
+          "option lang=en",
+          "option digits=latn",
+          "option theme=light",
+          "chart occupancy point 0",
+          "button \"Show as table\"",
+          "chart stay point 0",
+          "button \"Show as table\"",
+          "chart employees point 0",
+          "button \"Show as table\"",
+          "chart share point 0",
+          "button \"Show as table\"",
+          "chart change point 0",
+          "button \"Show as table\"",
+          "link \"Open the publication on \"",
+          "scrollable table"
+        ]
+      }
+    },
+    {
+      "id": "focus-visible-all-stops",
+      "description": "Every tab stop shows a visible focus indicator (outline or ring of 2px or more)",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "arrow-keys-en",
+      "description": "Arrow keys, Home and End move between data points, the status line follows the focus, and movement stops at the ends (English)",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "status-line-text",
+      "description": "The live status line holds the value of the focused point",
+      "pass": true,
+      "detail": "Q1 2024: Saudi employees 247,713; non-Saudi employees 696,586; total 944,299. 1 of 5"
+    },
+    {
+      "id": "table-toggle-keyboard",
+      "description": "Enter opens the table and Space closes it; the button state and label follow",
+      "pass": true,
+      "detail": {
+        "tableOpen": {
+          "hidden": false,
+          "expanded": "true",
+          "text": "Hide table",
+          "shown": true,
+          "cells": [
+            "60.9%",
+            "54.5%"
+          ]
+        },
+        "tableClosed": {
+          "hidden": true,
+          "expanded": "false",
+          "text": "Show as table"
+        }
+      }
+    },
+    {
+      "id": "lang-switch-keyboard",
+      "description": "Space on the Arabic option switches the page to Arabic: lang=\"ar\", dir=\"rtl\", Arabic title",
+      "pass": true,
+      "detail": {
+        "lang": "ar",
+        "dir": "rtl",
+        "title": "إحصاءات السياحة في السعودية، من الربع الأول 2024 إلى الربع الأول 2025"
+      }
+    },
+    {
+      "id": "saved-choice-survives-reload",
+      "description": "The chosen language is kept after a reload",
+      "pass": true,
+      "detail": {
+        "lang": "ar",
+        "dir": "rtl"
+      }
+    },
+    {
+      "id": "lang-dir-ar",
+      "description": "Arabic page: lang=\"ar\" and dir=\"rtl\"",
+      "pass": true,
+      "detail": {
+        "lang": "ar",
+        "dir": "rtl"
+      }
+    },
+    {
+      "id": "charts-present-ar",
+      "description": "Arabic page: five charts with titles, descriptions, summaries, status lines and tables",
+      "pass": true,
+      "detail": [
+        [
+          "occupancy",
+          "نسبة إشغال الغرف حسب الربع"
+        ],
+        [
+          "stay",
+          "متوسط مدة الإقامة"
+        ],
+        [
+          "employees",
+          "العاملون في السياحة: سعوديون وغير سعوديين"
+        ],
+        [
+          "share",
+          "نسبة السعوديين من العاملين في السياحة"
+        ],
+        [
+          "change",
+          "التغيّر في عدد العاملين بين أول ربع وآخر ربع"
+        ]
+      ]
+    },
+    {
+      "id": "layout-mirrors",
+      "description": "The layout mirrors: the title block is on the right of the header and the settings on the left; key-figure labels start at the right edge of their cards",
+      "pass": true,
+      "detail": {
+        "wrapLeft": 57,
+        "wrapRight": 1209,
+        "titleLeft": 700,
+        "titleRight": 1185,
+        "controlsLeft": 81,
+        "controlsRight": 668,
+        "firstChipLeft": 586,
+        "kfTextLeft": 1062,
+        "kfTextRight": 1149,
+        "kfCardLeft": 907,
+        "kfCardRight": 1164,
+        "textAlign": "start"
+      }
+    },
+    {
+      "id": "time-axis-rtl-in-page",
+      "description": "In the Arabic page the first quarter is the right-most point and the latest quarter the left-most; the value axis labels are on the right",
+      "pass": true,
+      "detail": {
+        "first": [
+          1080,
+          990,
+          900,
+          810,
+          720
+        ],
+        "second": [
+          1080,
+          990,
+          900,
+          810,
+          720
+        ],
+        "axisLabelCentre": 1140,
+        "svgLeft": 662,
+        "svgRight": 1164
+      }
+    },
+    {
+      "id": "arrow-keys-ar",
+      "description": "Arrow keys follow the mirrored time axis in Arabic",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "status-line-text-ar",
+      "description": "The Arabic status line holds the focused value (63.0) with Arabic words",
+      "pass": true,
+      "detail": "الفنادق، الربع الأول 2025: 63.0٪. 5 من 5"
+    },
+    {
+      "id": "digit-style",
+      "description": "Western digits: no Arabic-Indic digit on the page; Arabic-Indic digits: no Western digit in the figures",
+      "pass": true,
+      "detail": {
+        "latn": {
+          "latin": true,
+          "arabicIndic": false,
+          "sample": "‎+2.1 نقطة مئوية 60.9٪ في الربع الأول 2024، و63.0٪ في الربع الأول 2025 ‎-3.8 نقط"
+        },
+        "arab": {
+          "latin": false,
+          "arabicIndic": true,
+          "sample": "؜+٢٫١ نقطة مئوية ٦٠٫٩٪؜ في الربع الأول ٢٠٢٤، و٦٣٫٠٪؜ في الربع الأول ٢٠٢٥ ؜-٣٫٨ ن"
+        }
+      }
+    },
+    {
+      "id": "no-horizontal-scroll",
+      "description": "The page does not scroll sideways at 320, 390, 768, 1280 and 2000 px (English) and 320, 390, 768 and 1280 px (Arabic); nothing sticks out of the viewport",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "target-size-24",
+      "description": "Every control, link and chart point is at least 24 by 24 CSS px (WCAG 2.2 target size, minimum) at 390 and 1280 px",
+      "pass": true,
+      "detail": {
+        "smallest": 44,
+        "targets": {
+          "390": {
+            "option (radio)": {
+              "count": 7,
+              "minWidth": 58.1,
+              "minHeight": 44
+            },
+            "button": {
+              "count": 5,
+              "minWidth": 127.6,
+              "minHeight": 44
+            },
+            "link": {
+              "count": 1,
+              "minWidth": 308.5,
+              "minHeight": 44
+            },
+            "chart point": {
+              "count": 33,
+              "minWidth": 44,
+              "minHeight": 44
+            },
+            "scrollable table": {
+              "count": 2,
+              "minWidth": 324,
+              "minHeight": 325.5
+            }
+          },
+          "1280": {
+            "option (radio)": {
+              "count": 7,
+              "minWidth": 58.1,
+              "minHeight": 44
+            },
+            "button": {
+              "count": 5,
+              "minWidth": 127.6,
+              "minHeight": 44
+            },
+            "link": {
+              "count": 1,
+              "minWidth": 308.5,
+              "minHeight": 44
+            },
+            "chart point": {
+              "count": 33,
+              "minWidth": 44,
+              "minHeight": 44
+            },
+            "scrollable table": {
+              "count": 2,
+              "minWidth": 502,
+              "minHeight": 325.5
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "target-size-44-controls",
+      "description": "Options, buttons and chart points are at least 44 by 44 px (the larger target this project aims for)",
+      "pass": true,
+      "detail": {
+        "smallestControl": 44
+      }
+    },
+    {
+      "id": "colours-in-tokens",
+      "description": "Every text, background, border, outline, fill and stroke colour the page actually paints (light and dark, with a point focused and a table open) is one of the 16 tokens that scripts/a11y-record.js measures",
+      "pass": true,
+      "detail": [
+        [
+          "light",
+          []
+        ],
+        [
+          "dark",
+          []
+        ]
+      ]
+    },
+    {
+      "id": "theme-auto-follows-system",
+      "description": "Auto follows the system setting (dark system gives the dark tokens, light system the light tokens)",
+      "pass": true,
+      "detail": {
+        "autoDark": {
+          "bgToken": "#101820",
+          "inkToken": "#e6edf2",
+          "bodyBackground": "rgb(16, 24, 32)",
+          "bodyColor": "rgb(230, 237, 242)",
+          "colorScheme": "dark"
+        },
+        "autoLight": {
+          "bgToken": "#f3f6f8",
+          "inkToken": "#17232e",
+          "bodyBackground": "rgb(243, 246, 248)",
+          "bodyColor": "rgb(23, 35, 46)",
+          "colorScheme": "light"
+        },
+        "chosenDark": {
+          "bgToken": "#101820",
+          "inkToken": "#e6edf2",
+          "bodyBackground": "rgb(16, 24, 32)",
+          "bodyColor": "rgb(230, 237, 242)",
+          "colorScheme": "dark"
+        },
+        "chosenLight": {
+          "bgToken": "#f3f6f8",
+          "inkToken": "#17232e",
+          "bodyBackground": "rgb(243, 246, 248)",
+          "bodyColor": "rgb(23, 35, 46)",
+          "colorScheme": "light"
+        }
+      }
+    },
+    {
+      "id": "theme-choice-beats-system",
+      "description": "A chosen theme beats the system setting in both directions",
+      "pass": true,
+      "detail": {
+        "autoDark": {
+          "bgToken": "#101820",
+          "inkToken": "#e6edf2",
+          "bodyBackground": "rgb(16, 24, 32)",
+          "bodyColor": "rgb(230, 237, 242)",
+          "colorScheme": "dark"
+        },
+        "autoLight": {
+          "bgToken": "#f3f6f8",
+          "inkToken": "#17232e",
+          "bodyBackground": "rgb(243, 246, 248)",
+          "bodyColor": "rgb(23, 35, 46)",
+          "colorScheme": "light"
+        },
+        "chosenDark": {
+          "bgToken": "#101820",
+          "inkToken": "#e6edf2",
+          "bodyBackground": "rgb(16, 24, 32)",
+          "bodyColor": "rgb(230, 237, 242)",
+          "colorScheme": "dark"
+        },
+        "chosenLight": {
+          "bgToken": "#f3f6f8",
+          "inkToken": "#17232e",
+          "bodyBackground": "rgb(243, 246, 248)",
+          "bodyColor": "rgb(23, 35, 46)",
+          "colorScheme": "light"
+        }
+      }
+    },
+    {
+      "id": "reduced-motion",
+      "description": "With reduced motion on, transitions are cut to 0.001 s or less; without it they run",
+      "pass": true,
+      "detail": {
+        "motion": {
+          "buttonTransition": 0.000001,
+          "chipTransition": 0.000001
+        },
+        "motionNormal": {
+          "buttonTransition": 0.15,
+          "chipTransition": 0.15
+        }
+      }
+    },
+    {
+      "id": "print-stylesheet",
+      "description": "Print: settings, status lines and the keyboard card are hidden, every table is shown, and the dark theme prints with the light tokens",
+      "pass": true,
+      "detail": {
+        "print": {
+          "controlsVisible": false,
+          "skipVisible": true,
+          "statusVisible": false,
+          "keyboardVisible": false,
+          "tablesVisible": true,
+          "bodyBackground": "rgb(255, 255, 255)",
+          "surface": "#ffffff"
+        },
+        "pdfPages": 8
+      }
+    },
+    {
+      "id": "accessible-names",
+      "description": "Every button, option and link in the page has an accessible name in the browser's accessibility tree",
+      "pass": true,
+      "detail": {
+        "interactiveInTree": 14,
+        "interactiveInDom": 14,
+        "unnamed": []
+      }
+    },
+    {
+      "id": "chart-names-and-descriptions",
+      "description": "Each of the five charts is a named group with a description; every data point is an image with its own name",
+      "pass": true,
+      "detail": {
+        "groups": [
+          [
+            "Room occupancy by quarter",
+            896
+          ],
+          [
+            "Average length of stay",
+            902
+          ],
+          [
+            "Tourism employees, Saudi and non-Saudi",
+            704
+          ],
+          [
+            "Saudi share of tourism employees",
+            652
+          ],
+          [
+            "Change in employees, first to last quarter",
+            563
+          ]
+        ],
+        "points": 33
+      }
+    },
+    {
+      "id": "table-structure",
+      "description": "The open table exposes column and row headers",
+      "pass": true,
+      "detail": 22
+    },
+    {
+      "id": "no-console-errors",
+      "description": "No console error, warning or script exception during the whole run",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "no-network",
+      "description": "The page made no request except to local files (325 requests, 0 failed)",
+      "pass": true,
+      "detail": {
+        "nonLocal": [],
+        "failed": []
+      }
+    },
+    {
+      "id": "focus-ring-in-screenshot-state",
+      "description": "The Arabic keyboard-focus screenshot was taken with a chart point focused and its ring showing",
+      "pass": true,
+      "detail": {
+        "tag": "g",
+        "label": "chart occupancy point 2",
+        "indicator": true,
+        "how": "ring stroke 3px",
+        "focusVisible": true
+      }
+    },
+    {
+      "id": "no-keyboard-trap",
+      "description": "One more Tab after the last stop leaves the page content (no keyboard trap)",
+      "pass": true,
+      "detail": {
+        "after": ""
+      }
+    }
+  ],
+  "tabOrder": [
+    {
+      "stop": "skip link",
+      "indicator": true,
+      "how": "outline 3px solid",
+      "focusVisible": true
+    },
+    {
+      "stop": "option lang=en",
+      "indicator": true,
+      "how": "outline 3px solid",
+      "focusVisible": true
+    },
+    {
+      "stop": "option digits=latn",
+      "indicator": true,
+      "how": "outline 3px solid",
+      "focusVisible": true
+    },
+    {
+      "stop": "option theme=light",
+      "indicator": true,
+      "how": "outline 3px solid",
+      "focusVisible": true
+    },
+    {
+      "stop": "chart occupancy point 0",
+      "indicator": true,
+      "how": "ring stroke 3px",
+      "focusVisible": true
+    },
+    {
+      "stop": "button \"Show as table\"",
+      "indicator": true,
+      "how": "outline 3px solid",
+      "focusVisible": true
+    },
+    {
+      "stop": "chart stay point 0",
+      "indicator": true,
+      "how": "ring stroke 3px",
+      "focusVisible": true
+    },
+    {
+      "stop": "button \"Show as table\"",
+      "indicator": true,
+      "how": "outline 3px solid",
+      "focusVisible": true
+    },
+    {
+      "stop": "chart employees point 0",
+      "indicator": true,
+      "how": "ring stroke 3px",
+      "focusVisible": true
+    },
+    {
+      "stop": "button \"Show as table\"",
+      "indicator": true,
+      "how": "outline 3px solid",
+      "focusVisible": true
+    },
+    {
+      "stop": "chart share point 0",
+      "indicator": true,
+      "how": "ring stroke 3px",
+      "focusVisible": true
+    },
+    {
+      "stop": "button \"Show as table\"",
+      "indicator": true,
+      "how": "outline 3px solid",
+      "focusVisible": true
+    },
+    {
+      "stop": "chart change point 0",
+      "indicator": true,
+      "how": "ring stroke 3px",
+      "focusVisible": true
+    },
+    {
+      "stop": "button \"Show as table\"",
+      "indicator": true,
+      "how": "outline 3px solid",
+      "focusVisible": true
+    },
+    {
+      "stop": "link \"Open the publication on \"",
+      "indicator": true,
+      "how": "outline 3px solid",
+      "focusVisible": true
+    },
+    {
+      "stop": "scrollable table",
+      "indicator": true,
+      "how": "outline 3px solid",
+      "focusVisible": true
+    }
+  ],
+  "keyboardTests": {
+    "english": [
+      {
+        "step": "line: focus the first point",
+        "wanted": {
+          "series": 0,
+          "point": 0,
+          "statusMatchesFocus": true
+        },
+        "observed": {
+          "focusedIndex": 0,
+          "series": 0,
+          "point": 0,
+          "statusMatchesFocus": true
+        },
+        "pass": true
+      },
+      {
+        "step": "line: ArrowRight goes to the next quarter",
+        "wanted": {
+          "series": 0,
+          "point": 1,
+          "statusMatchesFocus": true
+        },
+        "observed": {
+          "focusedIndex": 1,
+          "series": 0,
+          "point": 1,
+          "statusMatchesFocus": true
+        },
+        "pass": true
+      },
+      {
+        "step": "line: ArrowRight stops at the last quarter",
+        "wanted": {
+          "series": 0,
+          "point": 4,
+          "statusMatchesFocus": true
+        },
+        "observed": {
+          "focusedIndex": 4,
+          "series": 0,
+          "point": 4,
+          "statusMatchesFocus": true
+        },
+        "pass": true
+      },
+      {
+        "step": "line: ArrowDown switches to the second line at the same quarter",
+        "wanted": {
+          "series": 1,
+          "point": 4,
+          "statusMatchesFocus": true
+        },
+        "observed": {
+          "focusedIndex": 9,
+          "series": 1,
+          "point": 4,
+          "statusMatchesFocus": true
+        },
+        "pass": true
+      },
+      {
+        "step": "line: Home goes to the first quarter of this line",
+        "wanted": {
+          "series": 1,
+          "point": 0,
+          "statusMatchesFocus": true
+        },
+        "observed": {
+          "focusedIndex": 5,
+          "series": 1,
+          "point": 0,
+          "statusMatchesFocus": true
+        },
+        "pass": true
+      },
+      {
+        "step": "line: End goes to the last quarter of this line",
+        "wanted": {
+          "series": 1,
+          "point": 4,
+          "statusMatchesFocus": true
+        },
+        "observed": {
+          "focusedIndex": 9,
+          "series": 1,
+          "point": 4,
+          "statusMatchesFocus": true
+        },
+        "pass": true
+      },
+      {
+        "step": "line: ArrowUp goes back to the first line",
+        "wanted": {
+          "series": 0,
+          "point": 4,
+          "statusMatchesFocus": true
+        },
+        "observed": {
+          "focusedIndex": 4,
+          "series": 0,
+          "point": 4,
+          "statusMatchesFocus": true
+        },
+        "pass": true
+      },
+      {
+        "step": "line: ArrowLeft goes to the previous quarter",
+        "wanted": {
+          "series": 0,
+          "point": 3,
+          "statusMatchesFocus": true
+        },
+        "observed": {
+          "focusedIndex": 3,
+          "series": 0,
+          "point": 3,
+          "statusMatchesFocus": true
+        },
+        "pass": true
+      },
+      {
+        "step": "line: only the focused point is a tab stop (roving tabindex)",
+        "wanted": [
+          "3"
+        ],
+        "observed": [
+          "3"
+        ],
+        "pass": true
+      },
+      {
+        "step": "bars: ArrowDown goes to the next bar",
+        "wanted": {
+          "focusedIndex": 1,
+          "statusMatchesFocus": true
+        },
+        "observed": {
+          "focusedIndex": 1,
+          "series": null,
+          "point": 1,
+          "statusMatchesFocus": true
+        },
+        "pass": true
+      },
+      {
+        "step": "bars: End goes to the last bar",
+        "wanted": {
+          "focusedIndex": 4,
+          "statusMatchesFocus": true
+        },
+        "observed": {
+          "focusedIndex": 4,
+          "series": null,
+          "point": 4,
+          "statusMatchesFocus": true
+        },
+        "pass": true
+      },
+      {
+        "step": "bars: ArrowDown stops at the last bar",
+        "wanted": {
+          "focusedIndex": 4,
+          "statusMatchesFocus": true
+        },
+        "observed": {
+          "focusedIndex": 4,
+          "series": null,
+          "point": 4,
+          "statusMatchesFocus": true
+        },
+        "pass": true
+      },
+      {
+        "step": "bars: ArrowUp goes to the previous bar",
+        "wanted": {
+          "focusedIndex": 3,
+          "statusMatchesFocus": true
+        },
+        "observed": {
+          "focusedIndex": 3,
+          "series": null,
+          "point": 3,
+          "statusMatchesFocus": true
+        },
+        "pass": true
+      },
+      {
+        "step": "bars: Home goes to the first bar",
+        "wanted": {
+          "focusedIndex": 0,
+          "statusMatchesFocus": true
+        },
+        "observed": {
+          "focusedIndex": 0,
+          "series": null,
+          "point": 0,
+          "statusMatchesFocus": true
+        },
+        "pass": true
+      }
+    ],
+    "arabic": [
+      {
+        "step": "Arabic line: ArrowLeft goes to the next quarter (time runs right to left)",
+        "wanted": {
+          "series": 0,
+          "point": 1,
+          "statusMatchesFocus": true
+        },
+        "observed": {
+          "series": 0,
+          "point": 1,
+          "statusMatchesFocus": true
+        },
+        "pass": true
+      },
+      {
+        "step": "Arabic line: ArrowLeft again goes to the third quarter",
+        "wanted": {
+          "series": 0,
+          "point": 2,
+          "statusMatchesFocus": true
+        },
+        "observed": {
+          "series": 0,
+          "point": 2,
+          "statusMatchesFocus": true
+        },
+        "pass": true
+      },
+      {
+        "step": "Arabic line: ArrowRight goes back to the previous quarter",
+        "wanted": {
+          "series": 0,
+          "point": 1,
+          "statusMatchesFocus": true
+        },
+        "observed": {
+          "series": 0,
+          "point": 1,
+          "statusMatchesFocus": true
+        },
+        "pass": true
+      },
+      {
+        "step": "Arabic line: ArrowRight stops at the first quarter",
+        "wanted": {
+          "series": 0,
+          "point": 0,
+          "statusMatchesFocus": true
+        },
+        "observed": {
+          "series": 0,
+          "point": 0,
+          "statusMatchesFocus": true
+        },
+        "pass": true
+      },
+      {
+        "step": "Arabic line: End goes to the last (latest) quarter",
+        "wanted": {
+          "series": 0,
+          "point": 4,
+          "statusMatchesFocus": true
+        },
+        "observed": {
+          "series": 0,
+          "point": 4,
+          "statusMatchesFocus": true
+        },
+        "pass": true
+      }
+    ]
+  },
+  "accessibleNames": [
+    {
+      "role": "link",
+      "name": "Skip to the content",
+      "describedBy": ""
+    },
+    {
+      "role": "heading",
+      "name": "Saudi tourism: occupancy, stays and employees",
+      "describedBy": ""
+    },
+    {
+      "role": "group",
+      "name": "Language",
+      "describedBy": ""
+    },
+    {
+      "role": "group",
+      "name": "Digits",
+      "describedBy": ""
+    },
+    {
+      "role": "group",
+      "name": "Theme",
+      "describedBy": ""
+    },
+    {
+      "role": "region",
+      "name": "Change from Q1 2024 to Q1 2025",
+      "describedBy": ""
+    },
+    {
+      "role": "region",
+      "name": "Room occupancy by quarter",
+      "describedBy": ""
+    },
+    {
+      "role": "region",
+      "name": "Average length of stay",
+      "describedBy": ""
+    },
+    {
+      "role": "region",
+      "name": "Tourism employees, Saudi and non-Saudi",
+      "describedBy": ""
+    },
+    {
+      "role": "region",
+      "name": "Saudi share of tourism employees",
+      "describedBy": ""
+    },
+    {
+      "role": "region",
+      "name": "Change in employees, first to last quarter",
+      "describedBy": ""
+    },
+    {
+      "role": "region",
+      "name": "Source and limits of the data",
+      "describedBy": ""
+    },
+    {
+      "role": "region",
+      "name": "Keyboard",
+      "describedBy": ""
+    },
+    {
+      "role": "heading",
+      "name": "About this project",
+      "describedBy": ""
+    },
+    {
+      "role": "radio",
+      "name": "English",
+      "describedBy": ""
+    },
+    {
+      "role": "radio",
+      "name": "العربية",
+      "describedBy": ""
+    },
+    {
+      "role": "radio",
+      "name": "Western digits, 0123",
+      "describedBy": ""
+    },
+    {
+      "role": "radio",
+      "name": "Arabic-Indic digits, ٠١٢٣",
+      "describedBy": ""
+    },
+    {
+      "role": "radio",
+      "name": "Auto",
+      "describedBy": ""
+    },
+    {
+      "role": "radio",
+      "name": "Light",
+      "describedBy": ""
+    },
+    {
+      "role": "radio",
+      "name": "Dark",
+      "describedBy": ""
+    },
+    {
+      "role": "heading",
+      "name": "Change from Q1 2024 to Q1 2025",
+      "describedBy": ""
+    },
+    {
+      "role": "heading",
+      "name": "Room occupancy by quarter",
+      "describedBy": ""
+    },
+    {
+      "role": "group",
+      "name": "Room occupancy by quarter",
+      "describedBy": "896 characters"
+    },
+    {
+      "role": "region",
+      "name": "Room occupancy by quarter: table, scrollable",
+      "describedBy": ""
+    },
+    {
+      "role": "heading",
+      "name": "Average length of stay",
+      "describedBy": ""
+    },
+    {
+      "role": "group",
+      "name": "Average length of stay",
+      "describedBy": "902 characters"
+    },
+    {
+      "role": "heading",
+      "name": "Tourism employees, Saudi and non-Saudi",
+      "describedBy": ""
+    },
+    {
+      "role": "group",
+      "name": "Tourism employees, Saudi and non-Saudi",
+      "describedBy": "704 characters"
+    },
+    {
+      "role": "heading",
+      "name": "Saudi share of tourism employees",
+      "describedBy": ""
+    },
+    {
+      "role": "group",
+      "name": "Saudi share of tourism employees",
+      "describedBy": "652 characters"
+    },
+    {
+      "role": "heading",
+      "name": "Change in employees, first to last quarter",
+      "describedBy": ""
+    },
+    {
+      "role": "group",
+      "name": "Change in employees, first to last quarter",
+      "describedBy": "563 characters"
+    },
+    {
+      "role": "heading",
+      "name": "Source and limits of the data",
+      "describedBy": ""
+    },
+    {
+      "role": "heading",
+      "name": "Limits",
+      "describedBy": ""
+    },
+    {
+      "role": "heading",
+      "name": "Keyboard",
+      "describedBy": ""
+    },
+    {
+      "role": "region",
+      "name": "Keyboard",
+      "describedBy": ""
+    },
+    {
+      "role": "button",
+      "name": "Hide table",
+      "describedBy": ""
+    },
+    {
+      "role": "button",
+      "name": "Show as table",
+      "describedBy": ""
+    },
+    {
+      "role": "button",
+      "name": "Show as table",
+      "describedBy": ""
+    },
+    {
+      "role": "button",
+      "name": "Show as table",
+      "describedBy": ""
+    },
+    {
+      "role": "button",
+      "name": "Show as table",
+      "describedBy": ""
+    },
+    {
+      "role": "link",
+      "name": "Open the publication on the publisher’s site",
+      "describedBy": ""
+    },
+    {
+      "role": "heading",
+      "name": "Hotel occupancy",
+      "describedBy": ""
+    },
+    {
+      "role": "heading",
+      "name": "Apartment occupancy",
+      "describedBy": ""
+    },
+    {
+      "role": "heading",
+      "name": "Tourism employees",
+      "describedBy": ""
+    },
+    {
+      "role": "heading",
+      "name": "Saudi share of employees",
+      "describedBy": ""
+    }
+  ],
+  "targetSizes": {
+    "390": {
+      "option (radio)": {
+        "count": 7,
+        "minWidth": 58.1,
+        "minHeight": 44
+      },
+      "button": {
+        "count": 5,
+        "minWidth": 127.6,
+        "minHeight": 44
+      },
+      "link": {
+        "count": 1,
+        "minWidth": 308.5,
+        "minHeight": 44
+      },
+      "chart point": {
+        "count": 33,
+        "minWidth": 44,
+        "minHeight": 44
+      },
+      "scrollable table": {
+        "count": 2,
+        "minWidth": 324,
+        "minHeight": 325.5
+      }
+    },
+    "1280": {
+      "option (radio)": {
+        "count": 7,
+        "minWidth": 58.1,
+        "minHeight": 44
+      },
+      "button": {
+        "count": 5,
+        "minWidth": 127.6,
+        "minHeight": 44
+      },
+      "link": {
+        "count": 1,
+        "minWidth": 308.5,
+        "minHeight": 44
+      },
+      "chart point": {
+        "count": 33,
+        "minWidth": 44,
+        "minHeight": 44
+      },
+      "scrollable table": {
+        "count": 2,
+        "minWidth": 502,
+        "minHeight": 325.5
+      }
+    }
+  },
+  "overflow": [
+    {
+      "lang": "en",
+      "width": 320,
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "offenders": []
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "offenders": []
+    },
+    {
+      "lang": "en",
+      "width": 768,
+      "scrollWidth": 753,
+      "clientWidth": 753,
+      "offenders": []
+    },
+    {
+      "lang": "en",
+      "width": 1280,
+      "scrollWidth": 1265,
+      "clientWidth": 1265,
+      "offenders": []
+    },
+    {
+      "lang": "en",
+      "width": 2000,
+      "scrollWidth": 1985,
+      "clientWidth": 1985,
+      "offenders": []
+    },
+    {
+      "lang": "ar",
+      "width": 320,
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "offenders": []
+    },
+    {
+      "lang": "ar",
+      "width": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "offenders": []
+    },
+    {
+      "lang": "ar",
+      "width": 768,
+      "scrollWidth": 753,
+      "clientWidth": 753,
+      "offenders": []
+    },
+    {
+      "lang": "ar",
+      "width": 1280,
+      "scrollWidth": 1265,
+      "clientWidth": 1265,
+      "offenders": []
+    }
+  ],
+  "requests": {
+    "total": 481,
+    "notLocal": 0,
+    "failed": 0
+  },
+  "colours": {
+    "light": {
+      "used": 14,
+      "unexpected": []
+    },
+    "dark": {
+      "used": 15,
+      "unexpected": []
+    }
+  },
+  "print": {
+    "pdfPages": 8
+  },
+  "screenshots": [
+    {
+      "file": "reports/images/en-light-wide.png",
+      "width": 1265,
+      "height": 4670,
+      "bytes": 456632
+    },
+    {
+      "file": "reports/images/en-light-narrow.png",
+      "width": 390,
+      "height": 9391,
+      "bytes": 431088
+    },
+    {
+      "file": "reports/images/en-dark-wide.png",
+      "width": 1265,
+      "height": 4670,
+      "bytes": 466615
+    },
+    {
+      "file": "reports/images/en-dark-narrow.png",
+      "width": 390,
+      "height": 9391,
+      "bytes": 442046
+    },
+    {
+      "file": "reports/images/ar-light-wide.png",
+      "width": 1265,
+      "height": 4881,
+      "bytes": 433578
+    },
+    {
+      "file": "reports/images/ar-light-narrow.png",
+      "width": 390,
+      "height": 10994,
+      "bytes": 437144
+    },
+    {
+      "file": "reports/images/ar-dark-wide.png",
+      "width": 1265,
+      "height": 4881,
+      "bytes": 439049
+    },
+    {
+      "file": "reports/images/ar-dark-narrow.png",
+      "width": 390,
+      "height": 10994,
+      "bytes": 441150
+    },
+    {
+      "file": "reports/images/ar-arabic-digits-wide.png",
+      "width": 1265,
+      "height": 4881,
+      "bytes": 419825
+    },
+    {
+      "file": "reports/images/en-table-open-narrow.png",
+      "width": 390,
+      "height": 9742,
+      "bytes": 450171
+    },
+    {
+      "file": "reports/images/ar-keyboard-focus-wide.png",
+      "width": 1265,
+      "height": 4881,
+      "bytes": 433798
+    }
+  ]
+}

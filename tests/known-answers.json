@@ -1,0 +1,60 @@
+{
+  "computedBy": "tests/known_answers.py (Python 3, decimal and fractions)",
+  "contrast": {
+    "blackOnWhite": "21.0000",
+    "grey767676OnWhite": "4.5422",
+    "grey777777OnWhite": "4.4781",
+    "shortHexF00OnWhite": "3.9985",
+    "whiteOnWhite": "1.0000"
+  },
+  "employeeChange": {
+    "nonSaudi": 43298,
+    "saudi": -4344,
+    "total": 38954
+  },
+  "employeePercentChange": {
+    "nonSaudi": "6.215743641129738",
+    "saudi": "-1.753642319942837",
+    "total": "4.125176453644449"
+  },
+  "nonSaudiSharePercent": [
+    "73.767524904717679",
+    "74.362863919514166",
+    "74.619055500095401",
+    "74.954450503915550",
+    "75.248588104994340"
+  ],
+  "percentagePoints": {
+    "apartmentFirstToLast": "-3.8",
+    "hotelFirstToLast": "2.1",
+    "hotelQuarterToQuarter": [
+      "-5.5",
+      "-9.3",
+      "9.9",
+      "7.0"
+    ]
+  },
+  "quarters": [
+    "2024-Q1",
+    "2024-Q2",
+    "2024-Q3",
+    "2024-Q4",
+    "2025-Q1"
+  ],
+  "saudiSharePercent": [
+    "26.232475095282321",
+    "25.637136080485834",
+    "25.380944499904599",
+    "25.045549496084450",
+    "24.751411895005660"
+  ],
+  "saudiSharePointChangeFirstToLast": "-1.481063200276661",
+  "saudiSharePointChangeRoundedTo2": "-1.48",
+  "totals": [
+    944299,
+    959175,
+    948629,
+    966531,
+    983253
+  ]
+}

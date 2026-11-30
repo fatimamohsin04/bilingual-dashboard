@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="description"
+      content="Official Saudi tourism statistics as accessible charts in English and Arabic, with keyboard navigation and a table for every chart."
+    />
+    <title>Saudi tourism statistics, Q1 2024 to Q1 2025</title>
+    <link rel="stylesheet" href="src/styles.css" />
+    <script src="src/prefs.js"></script>
+    <script src="src/boot.js"></script>
+    <script defer src="src/data.generated.js"></script>
+    <script defer src="src/stats.js"></script>
+    <script defer src="src/format.js"></script>
+    <script defer src="src/i18n.js"></script>
+    <script defer src="src/keys.js"></script>
+    <script defer src="src/spec.js"></script>
+    <script defer src="src/charts.js"></script>
+    <script defer src="src/sections.js"></script>
+    <script defer src="src/app.js"></script>
+  </head>
+  <body>
+    <a class="skip" id="skip-link" href="#main">Skip to the content</a>
+
+    <header class="site-header">
+      <div class="wrap">
+        <div class="titles">
+          <h1 id="page-title">Saudi tourism: occupancy, stays and employees</h1>
+          <p id="page-lede" class="lede">
+            National quarterly figures from the General Authority for Statistics (GASTAT).
+          </p>
+        </div>
+        <div class="controls">
+          <fieldset class="seg">
+            <legend data-i18n="ctl.language">Language</legend>
+            <div class="chips"><label class="chip"
+              ><input type="radio" name="lang" value="en" /><span lang="en">English</span></label
+            >
+            <label class="chip"
+              ><input type="radio" name="lang" value="ar" /><span lang="ar">العربية</span></label
+            >
+          </div></fieldset>
+          <fieldset class="seg">
+            <legend data-i18n="ctl.digits">Digits</legend>
+            <div class="chips"><label class="chip"
+              ><input
+                type="radio"
+                name="digits"
+                value="latn"
+                data-name-key="name.latn"
+                aria-label="Western digits, 0123"
+              /><span>0123</span></label
+            >
+            <label class="chip"
+              ><input
+                type="radio"
+                name="digits"
+                value="arab"
+                data-name-key="name.arab"
+                aria-label="Arabic-Indic digits, ٠١٢٣"
+              /><span>٠١٢٣</span></label
+            >
+          </div></fieldset>
+          <fieldset class="seg">
+            <legend data-i18n="ctl.theme">Theme</legend>
+            <div class="chips"><label class="chip"
+              ><input type="radio" name="theme" value="auto" /><span data-i18n="opt.auto">Auto</span></label
+            >
+            <label class="chip"
+              ><input type="radio" name="theme" value="light" /><span data-i18n="opt.light">Light</span></label
+            >
+            <label class="chip"
+              ><input type="radio" name="theme" value="dark" /><span data-i18n="opt.dark">Dark</span></label
+            >
+          </div></fieldset>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="wrap" tabindex="-1">
+      <p id="noscript-note" class="note">
+        This dashboard needs JavaScript to draw the charts. The figures are in data/tourism.csv.
+      </p>
+      <div id="content" class="content"></div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap"><div id="about" class="about"></div></div>
+    </footer>
+  </body>
+</html>

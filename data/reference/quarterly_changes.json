@@ -1,0 +1,37 @@
+[
+  {
+    "quarter": "2024-Q1",
+    "total_employees": 944299,
+    "employment_change_qoq": null,
+    "employment_change_qoq_pct": null,
+    "hotel_change_qoq_pp": null
+  },
+  {
+    "quarter": "2024-Q2",
+    "total_employees": 959175,
+    "employment_change_qoq": 14876,
+    "employment_change_qoq_pct": 1.58,
+    "hotel_change_qoq_pp": -5.5
+  },
+  {
+    "quarter": "2024-Q3",
+    "total_employees": 948629,
+    "employment_change_qoq": -10546,
+    "employment_change_qoq_pct": -1.1,
+    "hotel_change_qoq_pp": -9.3
+  },
+  {
+    "quarter": "2024-Q4",
+    "total_employees": 966531,
+    "employment_change_qoq": 17902,
+    "employment_change_qoq_pct": 1.89,
+    "hotel_change_qoq_pp": 9.9
+  },
+  {
+    "quarter": "2025-Q1",
+    "total_employees": 983253,
+    "employment_change_qoq": 16722,
+    "employment_change_qoq_pct": 1.73,
+    "hotel_change_qoq_pp": 7.0
+  }
+]

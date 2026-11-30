@@ -1,0 +1,16 @@
+{
+  "publisher": "General Authority for Statistics, Saudi Arabia",
+  "title": "Tourism Establishments Statistics - Q1 of 2025",
+  "url": "https://www.stats.gov.sa/documents/d/guest/tourism-establishments-statistics-q1-of-2025-en-pdf",
+  "retrieved": "2026-10-14",
+  "retrieved_copy": "https://ent.news/2025/7/250.pdf",
+  "retrieval_note": "The official document endpoint timed out. Values were checked against a mirror of the GASTAT publication, including its charts. The mirror is not the publisher.",
+  "scope": "National aggregates, Q1 2024 to Q1 2025. Historical study, not a current market forecast.",
+  "method": "Manual transcription of Figures 1, 3 and 4. Reconcile the CSV against the cited figures before refreshing.",
+  "columns": {
+    "occupancy": "Figure 1, page 1",
+    "stay_nights": "Figure 3, page 1",
+    "employees": "Figure 4, page 1"
+  },
+  "reuse": "Only transcribed aggregate statistics are included. The full publication remains on the publisher website."
+}
