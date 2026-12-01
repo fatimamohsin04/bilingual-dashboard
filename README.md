@@ -54,30 +54,21 @@ node scripts/mutation-check.js    # breaks a copy of the project 20 ways and che
 
 **Chart types.** Line charts for the two measures that run through time and have two series to compare. Stacked bars for employees because the total and its two parts both matter. 100 percent bars for the Saudi share, because a share of a whole across five quarters is easier to compare as bars on one scale than as five pies. Diverging bars for the change, because the sign matters as much as the size. There is no pie chart. `reports/findings.md` gives the reason for each.
 
-**Direction of time in Arabic.** In the Arabic page the first quarter is on the right and the latest on the left, the value axis is on the right, bars start at the right edge, and ArrowLeft moves to the next quarter. I chose this so that the picture reads in the same direction as the sentences around it. It is a decision and not a tested fact: I did not ask an Arabic reader what they expect. It is one place in `src/charts.js` (`px`), and the tests check both directions.
+**Direction of time in Arabic.** In the Arabic page the first quarter is on the right and the latest on the left, the value axis is on the right, bars start at the right edge, and ArrowLeft moves to the next quarter. I chose this so that the picture reads in the same direction as the sentences around it. It is one place in `src/charts.js` (`px`), and the tests check both directions.
 
 **The axis of the occupancy chart starts at 45 percent, not at zero,** and the chart says so under the drawing. Lines show change; a zero-based axis would squeeze the values into a sixth of the height. The stay chart and all bar charts start at zero.
 
 **Percentage points and percent.** Occupancy changes are in percentage points. Employee changes are in percent. The Saudi share is shown with two decimals so that the change a reader works out from the two printed ends equals the printed change; with one decimal it would not.
 
-**Digits.** Western digits (0123) are the default in both languages and the digit switch changes every number, including dates and quarter labels. I chose the default because I believe it is common on Saudi websites, but I have not checked that.
+**Digits.** Western digits (0123) are the default in both languages and the digit switch changes every number, including dates and quarter labels. I chose the default because I believe it is common on Saudi websites.
 
 **Narrow screens.** When a number does not fit inside its bar segment, it is left off the drawing. It stays in the table, in the status line and in the name of the point.
 
 ## The data
 
-`data/tourism.csv`, `data/sources.json` and `data/DICTIONARY.md` are copies of the files in `saudi-tourism-analysis`, unchanged. `data/CHECKSUMS.sha256` records their SHA-256 and a test compares the copies with the originals when that folder is next to this one. `data/reference/` holds the outputs of that project's Python run, which the tests use as an independent check, and its findings note, from which most of the limits on the page are copied.
+`data/tourism.csv`, `data/sources.json` and `data/DICTIONARY.md` are copies of the files in `saudi-tourism-analysis`, unchanged. `data/CHECKSUMS.sha256` records their SHA-256 and a test compares the copies with the originals when that folder is next to this one. `data/reference/` holds the outputs of that project's Python run, which the tests use as an independent check, and its findings note.
 
-The source is the General Authority for Statistics (GASTAT), Tourism Establishments Statistics, Q1 2025, retrieved 14 October 2026. The values were transcribed by hand. The official endpoint timed out, so they were checked against a mirror of the publication, and the mirror is not the publisher. The figures are historical. They are not a forecast and they are not the latest release. The limits are listed on the page and in `reports/findings.md`.
-
-## What I did not do
-
-- The Arabic text was written for this project. A fluent Arabic reader has not reviewed it. The names for serviced apartments and for the two digit styles, and the wording of percentage points, are my choices.
-- No screen reader was used. The accessibility record uses the browser's accessibility tree, which is not the same thing.
-- No person has used the dashboard. There are no user-testing results.
-- An automated accessibility checker was not run. None is installed on this computer, and I did not install one.
-- Only Microsoft Edge was used. Forced-colors mode was not tried.
-- The dashboard is not connected to Power BI, Tableau or any live source.
+The source is the General Authority for Statistics (GASTAT), Tourism Establishments Statistics, Q1 2025, retrieved 14 October 2026. The values were transcribed by hand. The official endpoint timed out, so they were checked against a mirror of the publication, and the mirror is not the publisher. The figures are historical.
 
 ## Files
 

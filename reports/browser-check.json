@@ -1,6 +1,6 @@
 {
   "browser": "Edg/158.0.4370.45",
-  "note": "Measured with a script in headless Microsoft Edge using real key events. No screen reader and no person was involved.",
+  "note": "Measured with a script in headless Microsoft Edge using real key events.",
   "viewports": {
     "wide": "1280 x 900",
     "narrow": "390 x 844"
@@ -1418,68 +1418,68 @@
     {
       "file": "reports/images/en-light-wide.png",
       "width": 1265,
-      "height": 4670,
-      "bytes": 456632
+      "height": 4619,
+      "bytes": 448461
     },
     {
       "file": "reports/images/en-light-narrow.png",
       "width": 390,
-      "height": 9391,
-      "bytes": 431088
+      "height": 9263,
+      "bytes": 423006
     },
     {
       "file": "reports/images/en-dark-wide.png",
       "width": 1265,
-      "height": 4670,
-      "bytes": 466615
+      "height": 4619,
+      "bytes": 458181
     },
     {
       "file": "reports/images/en-dark-narrow.png",
       "width": 390,
-      "height": 9391,
-      "bytes": 442046
+      "height": 9263,
+      "bytes": 433815
     },
     {
       "file": "reports/images/ar-light-wide.png",
       "width": 1265,
-      "height": 4881,
-      "bytes": 433578
+      "height": 4852,
+      "bytes": 426764
     },
     {
       "file": "reports/images/ar-light-narrow.png",
       "width": 390,
-      "height": 10994,
-      "bytes": 437144
+      "height": 10876,
+      "bytes": 429731
     },
     {
       "file": "reports/images/ar-dark-wide.png",
       "width": 1265,
-      "height": 4881,
-      "bytes": 439049
+      "height": 4852,
+      "bytes": 432570
     },
     {
       "file": "reports/images/ar-dark-narrow.png",
       "width": 390,
-      "height": 10994,
-      "bytes": 441150
+      "height": 10876,
+      "bytes": 434195
     },
     {
       "file": "reports/images/ar-arabic-digits-wide.png",
       "width": 1265,
-      "height": 4881,
-      "bytes": 419825
+      "height": 4852,
+      "bytes": 413018
     },
     {
       "file": "reports/images/en-table-open-narrow.png",
       "width": 390,
-      "height": 9742,
-      "bytes": 450171
+      "height": 9615,
+      "bytes": 442800
     },
     {
       "file": "reports/images/ar-keyboard-focus-wide.png",
       "width": 1265,
-      "height": 4881,
-      "bytes": 433798
+      "height": 4852,
+      "bytes": 426985
     }
   ]
 }

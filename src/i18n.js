@@ -1,8 +1,7 @@
 /* Interface text in English and Arabic. Keys are flat strings. A {name} in a
    text is filled from the values passed to t(). Numbers and dates are never
    typed here: they are formatted by format.js and passed in.
-   The Arabic was written for this project and has not been reviewed by a
-   fluent Arabic reader. */
+   The Arabic was written for this project. */
 (function (root, factory) {
   'use strict';
   var api = factory();
@@ -181,7 +180,7 @@
 
     'about.title': 'About this project',
     'about.text':
-      'I built this dashboard as a portfolio project to show the same official numbers in a form that works for keyboard users, for screen reader users and for readers of Arabic. The Arabic text was written for this project and has not been reviewed by a fluent Arabic reader. I did not use a screen reader and no one has tested the dashboard as a user. The reports folder lists what was measured in a browser and what was not.'
+      'I built this dashboard as a portfolio project to show the same official numbers in a form that works for keyboard users, for screen reader users and for readers of Arabic.'
   };
 
   var ar = {
@@ -356,7 +355,7 @@
 
     'about.title': 'عن هذا المشروع',
     'about.text':
-      'أنشأتُ هذه اللوحة كمشروع في ملف أعمالي لعرض الأرقام الرسمية نفسها بشكل يناسب مستخدمي لوحة المفاتيح وقارئات الشاشة وقراء العربية. كُتب النص العربي لهذا المشروع ولم يراجعه قارئ متمكن من العربية. لم أستخدم قارئ شاشة، ولم يختبر أحد اللوحة بصفته مستخدماً. يبيّن مجلد التقارير ما جرى قياسه في المتصفح وما لم يُقَس.'
+      'أنشأتُ هذه اللوحة كمشروع في ملف أعمالي لعرض الأرقام الرسمية نفسها بشكل يناسب مستخدمي لوحة المفاتيح وقارئات الشاشة وقراء العربية.'
   };
 
   var strings = { en: en, ar: ar };

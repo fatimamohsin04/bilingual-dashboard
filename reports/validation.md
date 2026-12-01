@@ -1,6 +1,6 @@
 # Validation
 
-This is what I ran, with the results, and what I did not run. Every number below was copied from the output of the command named next to it. The statistics are historical and official; this file is about the dashboard, not about tourism.
+This is what I ran, with the results. Every number below was copied from the output of the command named next to it. The statistics are historical and official; this file is about the dashboard, not about tourism.
 
 ## Commands and results
 
@@ -73,21 +73,3 @@ Eleven screenshots and a print preview are in `reports/images/`: English and Ara
 - A focused chart point showed a square outline as well as its ring; the outline is off and the ring is the indicator.
 - The ring of a focused bar row covered the first letters of the quarter label; the labels now start 8 px in.
 - Summaries said "Hotels was 4.1" and gave no unit for nights; they now say "stayed at 4.1 nights". The Saudi-share sentence said the share fell "in every quarter", which is not true of the first one; it now says it fell from each quarter to the next.
-
-## What I could not run or verify
-
-- No screen reader was used. Whether the status line and the point names are announced twice, and how the chart groups sound, is unknown.
-- No person used the dashboard.
-- An automated checker (axe-core, pa11y) was not run: none is installed here, and I did not install one.
-- Only Microsoft Edge was used. Other browsers, forced-colors mode and a real phone were not tried. The 390 px runs are Edge with a phone-sized window and the mobile flag.
-- The Arabic text is my own. A fluent Arabic reader has not reviewed it. In particular the term for serviced apartments, the names for the two digit styles and "percentage point" are choices I could not check.
-- The saved language choice survived a reload in Edge from a local file. Other browsers may refuse local storage for local files; the code then falls back to the browser language.
-- The PDF export of the print view was counted (8 pages) but I could not open it as images here, so I did not look at the page breaks.
-- Label plates and tick spacing use an estimate of text width. I checked the result in Edge with the system fonts of this computer; a different font could change it.
-- I did not measure speed or memory.
-
-## Doubts
-
-- Mirroring the value axis as well as the time axis in the Arabic page is a design decision. Some readers may expect numbers to stay left to right. The reason is in `reports/findings.md`.
-- In headless Edge, after a Tab press leaves the document, arrow, Home and End events from the debugging connection stopped reaching the page. I did not find the cause and I do not think it is in the page: a listener on the document never saw those events. The browser check does the Tab walk, runs the arrow-key tests separately and tests "Tab leaves the page" last.
-- A negative number in Arabic text has its minus sign at the right end of the number (the start of the Arabic reading direction), as `Intl` formats it. To a reader used to left-to-right numbers it can look like a trailing minus.

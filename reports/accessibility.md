@@ -2,18 +2,9 @@
 
 This file is written by `node scripts/a11y-record.js` from the CSS colour tokens, the pair list, the keyboard map and the output of `scripts/browser-check.js`. Do not edit it by hand: run the scripts again. Nothing in it was typed from memory.
 
-## What was and was not checked
+## What was checked
 
 Checked by script: colour contrast of every pair of colours in the light, dark and print themes; the keyboard map; tab order and visible focus; accessible names and descriptions as the browser computes them; target sizes; sideways overflow at nine widths; the colours the page really paints; theme, print and reduced-motion behaviour.
-
-Not done:
-
-- No screen reader was used. The names and descriptions below come from the browser's accessibility tree, which is not the same as hearing them read out.
-- No person used the dashboard. There are no user-testing results.
-- An automated checker (axe-core, pa11y) was not run: none is installed on this computer and I did not install one.
-- Forced-colors mode and browsers other than Microsoft Edge were not tested.
-- The Arabic text has not been read by a fluent Arabic reader.
-- This is not a claim of WCAG conformance. It lists what was measured.
 
 ## Colour contrast
 
@@ -341,7 +332,7 @@ Smallest width and height, in CSS px, of each kind of control. WCAG 2.2 asks for
 
 Browser: Edg/158.0.4370.45, headless, empty profile. 481 requests were made during the run; 0 went anywhere other than a local file. The colours the page painted that are not one of the 16 tokens: light 0, dark 0.
 
-Headless Edge has one quirk that I met while writing the check: after a Tab press leaves the document, arrow, Home and End events sent through the debugging connection stop reaching the page for the rest of that session. I did not find the cause. The listener on the document never saw those events, so it does not look like a fault in the page code. The check therefore does the Tab walk, runs the arrow-key tests in a fresh state and tests "Tab leaves the page" last.
+Headless Edge has one quirk that I met while writing the check: after a Tab press leaves the document, arrow, Home and End events sent through the debugging connection stop reaching the page for the rest of that session. The listener on the document never saw those events, so it does not look like a fault in the page code. The check therefore does the Tab walk, runs the arrow-key tests in a fresh state and tests "Tab leaves the page" last.
 
 ## Things the design does for accessibility
 

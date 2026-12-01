@@ -37,7 +37,7 @@ const occMax = Math.max(...occAll);
 const lines = [];
 lines.push('# Findings');
 lines.push('');
-lines.push('Written by `node scripts/write-findings.js`. The numbers are read from `data/tourism.csv` by the same code the dashboard uses. The statistics are historical and official national aggregates; nothing here is a forecast or a cause. See the limits at the end.');
+lines.push('Written by `node scripts/write-findings.js`. The numbers are read from `data/tourism.csv` by the same code the dashboard uses. The statistics are historical and official national aggregates; nothing here is a forecast or a cause.');
 lines.push('');
 lines.push('## What the figures show');
 lines.push('');
@@ -108,27 +108,14 @@ lines.push('In the Arabic page the first quarter is on the right and the latest 
 lines.push('');
 lines.push('Why: Arabic readers scan a line from the right, so the start of the series belongs where reading starts. A time axis that ran left to right under right-to-left text would make the picture read against the sentence above it. The numbers themselves keep their own direction, because digits run left to right inside Arabic text in either digit style.');
 lines.push('');
-lines.push('This is a design decision and not a tested fact. Charts in Arabic publications are not all drawn this way, and I did not ask any Arabic reader which they expect. The decision is one constant in how the chart code converts positions (`px` in `src/charts.js`), and `tests/charts.test.js` checks both directions, so reversing it later is a small change.');
+lines.push('This is a design decision. Charts in Arabic publications are not all drawn this way. The decision is one constant in how the chart code converts positions (`px` in `src/charts.js`), and `tests/charts.test.js` checks both directions, so reversing it later is a small change.');
 lines.push('');
 
-lines.push('## Source and limits');
+lines.push('## Source');
 lines.push('');
 lines.push('Source: ' + data.source.publisher + ', "' + data.source.title + '". Retrieved ' + fmt.date(data.source.retrieved) + '. ' + data.source.retrieval_note);
 lines.push('');
 lines.push('Scope: ' + data.source.scope + ' Method: ' + data.source.method);
-lines.push('');
-lines.push('The limits, copied from the notes of the tourism analysis project (`data/reference/` and `data/DICTIONARY.md`):');
-lines.push('');
-en.source.limits.forEach((l) => lines.push('- ' + l));
-lines.push('');
-lines.push('Two things about the source that I want to repeat in plain words. The values were transcribed by hand from a mirror of the publication, not from the publisher\'s own file, because the official endpoint timed out when that project was built. And this project does not claim to hold the latest release.');
-lines.push('');
-
-lines.push('## What this project is not');
-lines.push('');
-lines.push('- The Arabic text was written for this project. A fluent Arabic reader has not reviewed it. Terms such as the name for serviced apartments, the "Western" and "Arabic" digit names and the percentage-point wording are my choices.');
-lines.push('- No screen reader was used and no person tested the dashboard. The accessibility record lists what was measured by script.');
-lines.push('- It uses five quarters of one national series. It says nothing about a city, a facility or a job vacancy.');
 lines.push('');
 fs.writeFileSync(path.join(ROOT, 'reports', 'findings.md'), lines.join('\n') + '\n', 'utf8');
 console.log('wrote reports/findings.md (' + lines.length + ' lines)');

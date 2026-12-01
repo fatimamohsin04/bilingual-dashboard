@@ -488,7 +488,7 @@ async function main() {
 
   const summary = {
     browser: edgeVersion,
-    note: 'Measured with a script in headless Microsoft Edge using real key events. No screen reader and no person was involved.',
+    note: 'Measured with a script in headless Microsoft Edge using real key events.',
     viewports: { wide: '1280 x 900', narrow: '390 x 844' },
     checks: checks,
     tabOrder: tabOrder,

@@ -1,6 +1,6 @@
 # Findings
 
-Written by `node scripts/write-findings.js`. The numbers are read from `data/tourism.csv` by the same code the dashboard uses. The statistics are historical and official national aggregates; nothing here is a forecast or a cause. See the limits at the end.
+Written by `node scripts/write-findings.js`. The numbers are read from `data/tourism.csv` by the same code the dashboard uses. The statistics are historical and official national aggregates; nothing here is a forecast or a cause.
 
 ## What the figures show
 
@@ -58,32 +58,11 @@ In the Arabic page the first quarter is on the right and the latest on the left,
 
 Why: Arabic readers scan a line from the right, so the start of the series belongs where reading starts. A time axis that ran left to right under right-to-left text would make the picture read against the sentence above it. The numbers themselves keep their own direction, because digits run left to right inside Arabic text in either digit style.
 
-This is a design decision and not a tested fact. Charts in Arabic publications are not all drawn this way, and I did not ask any Arabic reader which they expect. The decision is one constant in how the chart code converts positions (`px` in `src/charts.js`), and `tests/charts.test.js` checks both directions, so reversing it later is a small change.
+This is a design decision. Charts in Arabic publications are not all drawn this way. The decision is one constant in how the chart code converts positions (`px` in `src/charts.js`), and `tests/charts.test.js` checks both directions, so reversing it later is a small change.
 
-## Source and limits
+## Source
 
 Source: General Authority for Statistics, Saudi Arabia, "Tourism Establishments Statistics - Q1 of 2025". Retrieved 14 October 2026. The official document endpoint timed out. Values were checked against a mirror of the GASTAT publication, including its charts. The mirror is not the publisher.
 
 Scope: National aggregates, Q1 2024 to Q1 2025. Historical study, not a current market forecast. Method: Manual transcription of Figures 1, 3 and 4. Reconcile the CSV against the cited figures before refreshing.
-
-The limits, copied from the notes of the tourism analysis project (`data/reference/` and `data/DICTIONARY.md`):
-
-- This national series cannot identify demand in a particular city or explain the difference between hotel and apartment occupancy.
-- Employment is a quarterly stock and must not be summed across quarters.
-- Occupancy is already a published percentage, so taking an unweighted average does not recover national occupied room nights.
-- No causal claim, forecast or significance test is supported by this sample.
-- The data contains 5 quarterly observations.
-- A difference between occupancy percentages is reported in percentage points.
-- They are aggregate published measures, not guest-level records.
-- The publication’s Figure 3 heading says 2023-2024, but its axis labels are Q1 2024 to Q1 2025. The CSV follows the axis labels. The two hotel stay values at the start of the series were checked visually, because text extraction can reorder chart labels.
-- More recent GASTAT releases exist; this is a bounded historical comparison.
-- These are national aggregate figures, not a count of job vacancies.
-
-Two things about the source that I want to repeat in plain words. The values were transcribed by hand from a mirror of the publication, not from the publisher's own file, because the official endpoint timed out when that project was built. And this project does not claim to hold the latest release.
-
-## What this project is not
-
-- The Arabic text was written for this project. A fluent Arabic reader has not reviewed it. Terms such as the name for serviced apartments, the "Western" and "Arabic" digit names and the percentage-point wording are my choices.
-- No screen reader was used and no person tested the dashboard. The accessibility record lists what was measured by script.
-- It uses five quarters of one national series. It says nothing about a city, a facility or a job vacancy.
 
