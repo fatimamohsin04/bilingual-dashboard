@@ -1419,25 +1419,25 @@
       "file": "reports/images/en-light-wide.png",
       "width": 1265,
       "height": 4619,
-      "bytes": 448461
+      "bytes": 448150
     },
     {
       "file": "reports/images/en-light-narrow.png",
       "width": 390,
       "height": 9263,
-      "bytes": 423006
+      "bytes": 422668
     },
     {
       "file": "reports/images/en-dark-wide.png",
       "width": 1265,
       "height": 4619,
-      "bytes": 458181
+      "bytes": 457852
     },
     {
       "file": "reports/images/en-dark-narrow.png",
       "width": 390,
       "height": 9263,
-      "bytes": 433815
+      "bytes": 433288
     },
     {
       "file": "reports/images/ar-light-wide.png",
@@ -1473,7 +1473,7 @@
       "file": "reports/images/en-table-open-narrow.png",
       "width": 390,
       "height": 9615,
-      "bytes": 442800
+      "bytes": 442502
     },
     {
       "file": "reports/images/ar-keyboard-focus-wide.png",

@@ -1,6 +1,6 @@
 # An accessible bilingual dashboard for official tourism statistics
 
-I built this dashboard to show one small set of official Saudi tourism statistics in a form that a keyboard user, a screen reader user and a reader of Arabic can all use. It is plain HTML, CSS and JavaScript with no build step, no network request, no web font and no package. The charts are SVG drawn by my own code in `src/charts.js`, which is about 360 lines.
+I built this dashboard to show one small set of official Saudi tourism statistics in a form built for a keyboard user, a screen reader user and a reader of Arabic. It is plain HTML, CSS and JavaScript with no build step, no network request, no web font and no package. The charts are SVG drawn by my own code in `src/charts.js`, which is about 360 lines.
 
 The numbers are the ones from my tourism analysis project (`saudi-tourism-analysis`): national quarterly figures for hotel and apartment occupancy, average length of stay and employees. My earlier dashboards for them were English-only static pages. This one adds a language switch that mirrors the whole layout, a digit-style switch, a table behind every chart, arrow-key navigation inside the charts, light and dark themes, a print style and an accessibility record that is computed from the code.
 

@@ -180,7 +180,7 @@
 
     'about.title': 'About this project',
     'about.text':
-      'I built this dashboard as a portfolio project to show the same official numbers in a form that works for keyboard users, for screen reader users and for readers of Arabic.'
+      'I built this dashboard as a portfolio project to show the same official numbers in a form built for keyboard users, for screen reader users and for readers of Arabic.'
   };
 
   var ar = {
